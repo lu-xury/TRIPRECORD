@@ -1,0 +1,147 @@
+{
+  "locations": [
+    {
+      "id": "morykxqs656c0s",
+      "name": "洛阳",
+      "city": "洛阳",
+      "lat": 34.6181,
+      "lng": 112.4539,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "moryl5qbate1h2",
+      "name": "上海",
+      "city": "上海",
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "type": "separate",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "moryled1qmv1w6",
+      "name": "北京",
+      "city": "北京",
+      "lat": 39.9057,
+      "lng": 116.3913,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morylogvzohnaa",
+      "name": "合肥",
+      "city": "合肥",
+      "lat": 31.8206,
+      "lng": 117.2272,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morylua4ohsef8",
+      "name": "苏州",
+      "city": "苏州",
+      "lat": 31.299,
+      "lng": 120.5853,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morympkyhrxrz6",
+      "name": "南京",
+      "city": "南京",
+      "lat": 32.0603,
+      "lng": 118.7969,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morymzoufwh12o",
+      "name": "香格里拉",
+      "city": "香格里拉",
+      "lat": 27.8256,
+      "lng": 99.7025,
+      "type": "me",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "moryn9ssghqadb",
+      "name": "遵义",
+      "city": "遵义",
+      "lat": 27.7263,
+      "lng": 106.9273,
+      "type": "me",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morynp6hc1dr0w",
+      "name": "大理",
+      "city": "大理",
+      "lat": 25.6065,
+      "lng": 100.2676,
+      "type": "me",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "moryo254bl7p58",
+      "name": "西安",
+      "city": "西安",
+      "lat": 34.3416,
+      "lng": 108.9398,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "moryoh93vnr9yv",
+      "name": "珠海",
+      "city": "珠海",
+      "lat": 22.2707,
+      "lng": 113.5767,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morypexnwk6tho",
+      "name": "秦皇岛",
+      "city": "秦皇岛",
+      "lat": 39.9354,
+      "lng": 119.6001,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "morz33necwqm2m",
+      "name": "武汉",
+      "city": "武汉",
+      "lat": 30.578891,
+      "lng": 114.2921197,
+      "type": "together",
+      "date": "",
+      "notes": "",
+      "photos": []
+    }
+  ]
+}
